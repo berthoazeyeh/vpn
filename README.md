@@ -63,8 +63,48 @@ This application prioritizes **visual polish and user experience**:
 flutter pub get
 ```
 
+### 2 Generate Translation files
+
+```bash
+dart run easy_localization:generate -S assets/i18n -f keys -u -O modules/featlink_core/lib/generated/ -o locale_keys.g.dart
+```
+
+### 2 Generate assets files
+
+```bash
+dart run build_runner build --delete-conflicting-outputs
+```
+
 ### 2 Build Project
 
 ```bash
 flutter run
 ```
+
+---
+
+## 👨‍💻 Developer
+
+**ROMÉO BERTHO AZEYE**
+
+Software Developer • Flutter Developer • Mobile Architect • UI/UX Enthusiast
+
+📍 Yaoundé, Cameroon  
+📧 berthoazeye21@gmail.com  
+📧 +237 6 76 80 40 24/ +237 6 93 89 58 45  
+🌐 [Linkedin](https://www.linkedin.com/in/rom%C3%A9o-bertho-azeye-a790a1248/)
+
+---
+
+## 📄 Copyright
+
+© 2026 ROMÉO BERTHO AZEYE. All rights reserved.
+
+This project and its design assets are protected by copyright law.  
+Unauthorized reproduction or redistribution is prohibited.
+
+---
+
+<p align="center">
+  Made with ❤️ using Flutter
+</p>
